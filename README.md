@@ -303,7 +303,7 @@ npm run allure:open
 
 ## Author
 
-**Khushbu Patel**
+**Khusbu Patel**
 
 Software Quality Assurance Analyst
 
