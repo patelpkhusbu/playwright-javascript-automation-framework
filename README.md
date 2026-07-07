@@ -191,7 +191,7 @@ This framework was designed with the following principles:
 Clone the repository:
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/patelpkhusbu/playwright-javascript-automation-framework
 ```
 
 Install dependencies:
